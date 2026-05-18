@@ -1,0 +1,12 @@
+node_modules/
+.vercel/
+dataset/
+training/dataset/
+*.pyc
+__pycache__/
+.DS_Store
+*.h5
+*.keras
+training/tfjs_model/
+training/hand_landmarker.task
+training/*.csv

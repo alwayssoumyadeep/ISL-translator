@@ -1,7 +1,7 @@
 {
-    "name": "isl-sign-language-translator",
+    "name": "asl-sign-language-translator",
     "version": "1.0.0",
-    "description": "Real-time Indian Sign Language translator using MediaPipe and TensorFlow.js",
+    "description": "Real-time American Sign Language translator using MediaPipe and TensorFlow.js",
     "private": true,
     "scripts": {
         "dev": "npx serve . -l 3000",
@@ -9,7 +9,7 @@
     },
     "keywords": [
         "sign-language",
-        "isl",
+        "asl",
         "mediapipe",
         "tensorflow.js",
         "real-time"

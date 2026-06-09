@@ -1,11 +1,10 @@
 """
-Full ISL Training Pipeline
+Full ASL Training Pipeline
 ==========================
 1. Download ASL Alphabet dataset from Kaggle
 2. Extract MediaPipe hand landmarks → CSV
 3. Train MLP classifier
-4. Export to TensorFlow.js format
-"""
+4. Export to TensorFlow.js format"""
 
 import os
 import sys
@@ -32,7 +31,7 @@ RANDOM_STATE = 42
 MP_CONFIDENCE = 0.5
 
 print("=" * 60)
-print("ISL Sign Language Training Pipeline")
+print("ASL Sign Language Training Pipeline")
 print("=" * 60)
 
 # ─── Step 1: Download Dataset ────────────────────────────────────────────────
